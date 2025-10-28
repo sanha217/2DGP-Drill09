@@ -1,4 +1,5 @@
-world = [[], []]
+# 레이어를 3단계로 분리 0: 잔디밭(소년 뒤) 1: 캐릭터 + 공 2: 잔디밭(소년 앞)
+world = [[], [], []]
 
 def add_object(o, depeh = 0):
     world[depeh].append(o)
